@@ -150,9 +150,6 @@
 #X obj 280 260 *~;
 #X obj 600 1110 lop~;
 #X obj 1610 210 * 160;
-#X obj 600 1140 delwrite~ delay 2000;
-#X obj 600 1170 delread~ delay;
-#X obj 1610 450 * 16;
 #X obj 600 1200 *~;
 #X obj 200 1045 / 127;
 #X obj 600 1230 dac~;
@@ -327,11 +324,7 @@
 #X connect 93 0 150 0;
 #X connect 150 0 149 1;
 #X connect 149 0 151 0;
-#X connect 151 0 152 1;
-#X connect 95 0 153 0;
-#X connect 153 0 152 0;
-#X connect 152 0 154 0;
-#X connect 99 0 155 0;
-#X connect 155 0 154 1;
-#X connect 154 0 156 0;
-#X connect 154 0 156 1;
+#X connect 99 0 152 0;
+#X connect 152 0 151 1;
+#X connect 151 0 153 0;
+#X connect 151 0 153 1;
